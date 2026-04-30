@@ -1,0 +1,4 @@
+com\hospital\hospital_management\controller\HomeController.class
+com\hospital\hospital_management\controller\DoctorController.class
+com\hospital\hospital_management\HospitalManagementApplication.class
+com\hospital\hospital_management\controller\PatientController.class
